@@ -7,7 +7,7 @@ function Header() {
         <div className="flex items-center justify-between">
           <div className="flex items-center gap-4">
             <img src={logo} alt="Logo" className="h-12 w-auto" />
-            <h1 className="text-2xl font-bold text-primary">Mutuelle Chrétienne de Côte d’Ivoire</h1>
+            <h1 className="text-2xl font-bold text-primary">Mutuelle Chrétienne nationnale</h1>
           </div>
           <nav className="hidden md:flex gap-6">
             <a href="#accueil" className="link link-hover">Accueil</a>
